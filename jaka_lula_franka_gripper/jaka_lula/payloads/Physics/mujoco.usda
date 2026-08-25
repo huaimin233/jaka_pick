@@ -1,0 +1,349 @@
+#usda 1.0
+(
+    customLayerData = {
+        string creator = "URDF USD Converter v0.1.3"
+    }
+    defaultPrim = "jaka_lula"
+    doc = """Generated from Composed Stage of root layer C:\\Users\\35235\\AppData\\Local\\Temp\\tmpzev5nx7o\\jaka_lula.usdc
+
+
+Generated from Composed Stage of root layer C:\\Users\\35235\\AppData\\Local\\Temp\\urdf_import_jaka_lula_cvu10508\\usdex_jaka_lula\\jaka_lula.usdc
+
+
+Generated from Composed Stage of root layer C:\\Users\\35235\\AppData\\Local\\Temp\\urdf_import_jaka_lula_cvu10508\\temp_jaka_lula\\jaka_lula.usd
+
+
+Generated from Composed Stage of root layer D:\\ISAAC\\jaka_minicobot\\jaka_lula_franka_gripper\\jaka_lula\\payloads\\base.usd
+"""
+    kilogramsPerUnit = 1
+    metersPerUnit = 1
+    subLayers = [
+        @./physics.usda@
+    ]
+    upAxis = "Z"
+)
+
+over "jaka_lula"
+{
+    over "Physics"
+    {
+        def MjcActuator "joint_1_actuator"
+        {
+            uniform double[] mjc:biasPrm = [0, 0, -0.15000000596046448, 0, 0, 0, 0, 0, 0, 0]
+            uniform token mjc:biasType = "affine"
+            uniform double mjc:forceRange:max = 20
+            uniform double mjc:forceRange:min = -20
+            uniform double[] mjc:gainPrm = [0.15000000596046448, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+            uniform token mjc:gainType = "fixed"
+            custom rel mjc:target
+            prepend rel mjc:target = </jaka_lula/Physics/joint_1>
+        }
+
+        def MjcActuator "joint_2_actuator"
+        {
+            uniform double[] mjc:biasPrm = [0, 0, -0.11999999731779099, 0, 0, 0, 0, 0, 0, 0]
+            uniform token mjc:biasType = "affine"
+            uniform double mjc:forceRange:max = 20
+            uniform double mjc:forceRange:min = -20
+            uniform double[] mjc:gainPrm = [0.11999999731779099, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+            uniform token mjc:gainType = "fixed"
+            custom rel mjc:target
+            prepend rel mjc:target = </jaka_lula/Physics/joint_2>
+        }
+
+        def MjcActuator "joint_3_actuator"
+        {
+            uniform double[] mjc:biasPrm = [0, 0, -0.10000000149011612, 0, 0, 0, 0, 0, 0, 0]
+            uniform token mjc:biasType = "affine"
+            uniform double mjc:forceRange:max = 15
+            uniform double mjc:forceRange:min = -15
+            uniform double[] mjc:gainPrm = [0.10000000149011612, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+            uniform token mjc:gainType = "fixed"
+            custom rel mjc:target
+            prepend rel mjc:target = </jaka_lula/Physics/joint_3>
+        }
+
+        def MjcActuator "joint_4_actuator"
+        {
+            uniform double[] mjc:biasPrm = [0, 0, -0.05999999865889549, 0, 0, 0, 0, 0, 0, 0]
+            uniform token mjc:biasType = "affine"
+            uniform double mjc:forceRange:max = 10
+            uniform double mjc:forceRange:min = -10
+            uniform double[] mjc:gainPrm = [0.05999999865889549, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+            uniform token mjc:gainType = "fixed"
+            custom rel mjc:target
+            prepend rel mjc:target = </jaka_lula/Physics/joint_4>
+        }
+
+        def MjcActuator "joint_5_actuator"
+        {
+            uniform double[] mjc:biasPrm = [0, 0, -0.05999999865889549, 0, 0, 0, 0, 0, 0, 0]
+            uniform token mjc:biasType = "affine"
+            uniform double mjc:forceRange:max = 10
+            uniform double mjc:forceRange:min = -10
+            uniform double[] mjc:gainPrm = [0.05999999865889549, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+            uniform token mjc:gainType = "fixed"
+            custom rel mjc:target
+            prepend rel mjc:target = </jaka_lula/Physics/joint_5>
+        }
+
+        def MjcActuator "joint_6_actuator"
+        {
+            uniform double[] mjc:biasPrm = [0, 0, -0.029999999329447746, 0, 0, 0, 0, 0, 0, 0]
+            uniform token mjc:biasType = "affine"
+            uniform double mjc:forceRange:max = 5
+            uniform double mjc:forceRange:min = -5
+            uniform double[] mjc:gainPrm = [0.029999999329447746, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+            uniform token mjc:gainType = "fixed"
+            custom rel mjc:target
+            prepend rel mjc:target = </jaka_lula/Physics/joint_6>
+        }
+
+        def MjcActuator "panda_finger_joint1_actuator"
+        {
+            uniform double[] mjc:biasPrm = [0, -1000, -10, 0, 0, 0, 0, 0, 0, 0]
+            uniform token mjc:biasType = "affine"
+            uniform double mjc:forceRange:max = 20
+            uniform double mjc:forceRange:min = -20
+            uniform double[] mjc:gainPrm = [1000, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+            uniform token mjc:gainType = "fixed"
+            custom rel mjc:target
+            prepend rel mjc:target = </jaka_lula/Physics/panda_finger_joint1>
+        }
+
+        def MjcActuator "panda_finger_joint2_actuator"
+        {
+            uniform double[] mjc:biasPrm = [0, -1000, -10, 0, 0, 0, 0, 0, 0, 0]
+            uniform token mjc:biasType = "affine"
+            uniform double mjc:forceRange:max = 20
+            uniform double mjc:forceRange:min = -20
+            uniform double[] mjc:gainPrm = [1000, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+            uniform token mjc:gainType = "fixed"
+            custom rel mjc:target
+            prepend rel mjc:target = </jaka_lula/Physics/panda_finger_joint2>
+        }
+
+        over "joint_1" (
+            delete apiSchemas = ["PhysicsDriveAPI:angular", "PhysicsJointStateAPI:angular"]
+        )
+        {
+            custom float mjc:frictionloss = 0.02
+        }
+
+        over "joint_2" (
+            delete apiSchemas = ["PhysicsDriveAPI:angular", "PhysicsJointStateAPI:angular"]
+        )
+        {
+            custom float mjc:frictionloss = 0.02
+        }
+
+        over "joint_3" (
+            delete apiSchemas = ["PhysicsDriveAPI:angular", "PhysicsJointStateAPI:angular"]
+        )
+        {
+            custom float mjc:frictionloss = 0.015
+        }
+
+        over "joint_4" (
+            delete apiSchemas = ["PhysicsDriveAPI:angular", "PhysicsJointStateAPI:angular"]
+        )
+        {
+            custom float mjc:frictionloss = 0.01
+        }
+
+        over "joint_5" (
+            delete apiSchemas = ["PhysicsDriveAPI:angular", "PhysicsJointStateAPI:angular"]
+        )
+        {
+            custom float mjc:frictionloss = 0.01
+        }
+
+        over "joint_6" (
+            delete apiSchemas = ["PhysicsDriveAPI:angular", "PhysicsJointStateAPI:angular"]
+        )
+        {
+            custom float mjc:frictionloss = 0.005
+        }
+
+        over "panda_finger_joint1" (
+            delete apiSchemas = ["PhysicsDriveAPI:linear", "PhysicsJointStateAPI:linear"]
+        )
+        {
+            custom float mjc:frictionloss = 0.1
+        }
+
+        over "panda_finger_joint2" (
+            delete apiSchemas = ["PhysicsDriveAPI:linear", "PhysicsJointStateAPI:linear"]
+        )
+        {
+            custom float mjc:frictionloss = 0.1
+        }
+
+        over "root_joint"
+        {
+        }
+
+        over "jaka_to_panda_hand"
+        {
+        }
+    }
+
+    over "Geometry"
+    {
+        over "base_link"
+        {
+            over "link_1"
+            {
+                over "link_2"
+                {
+                    over "link_3"
+                    {
+                        over "link_4"
+                        {
+                            over "link_5"
+                            {
+                                over "link_6"
+                                {
+                                    over "panda_hand"
+                                    {
+                                        over "panda_leftfinger"
+                                        {
+                                            over "finger"
+                                            {
+                                                over "tn__Part__Feature007_pO"
+                                                {
+                                                }
+
+                                                over "tn__Part__Feature001006_bT"
+                                                {
+                                                }
+                                            }
+
+                                            over "finger_1"
+                                            {
+                                            }
+                                        }
+
+                                        over "panda_rightfinger"
+                                        {
+                                            over "finger"
+                                            {
+                                                over "tn__Part__Feature007_pO"
+                                                {
+                                                }
+
+                                                over "tn__Part__Feature001006_bT"
+                                                {
+                                                }
+                                            }
+
+                                            over "finger_1"
+                                            {
+                                            }
+                                        }
+
+                                        over "jaka_gripper_center"
+                                        {
+                                        }
+
+                                        over "hand"
+                                        {
+                                            over "tn__Part__Feature002011_bT"
+                                            {
+                                            }
+
+                                            over "tn__Part__Feature005005_bT"
+                                            {
+                                            }
+
+                                            over "tn__Part__Feature011_pO"
+                                            {
+                                            }
+
+                                            over "tn__Part__Feature001011_bT"
+                                            {
+                                            }
+
+                                            over "tn__Part__Feature005000_bT"
+                                            {
+                                            }
+                                        }
+
+                                        over "hand_1"
+                                        {
+                                        }
+                                    }
+
+                                    over "link_6"
+                                    {
+                                    }
+
+                                    over "link_6_1"
+                                    {
+                                    }
+                                }
+
+                                over "link_5"
+                                {
+                                }
+
+                                over "link_5_1"
+                                {
+                                }
+                            }
+
+                            over "link_4"
+                            {
+                            }
+
+                            over "link_4_1"
+                            {
+                            }
+                        }
+
+                        over "link_3"
+                        {
+                        }
+
+                        over "link_3_1"
+                        {
+                        }
+                    }
+
+                    over "link_2"
+                    {
+                    }
+
+                    over "link_2_1"
+                    {
+                    }
+                }
+
+                over "link_1"
+                {
+                }
+
+                over "link_1_1"
+                {
+                }
+            }
+
+            over "base_link"
+            {
+            }
+
+            over "base_link_1"
+            {
+            }
+        }
+    }
+
+    over "Materials"
+    {
+    }
+
+    over "VisualMaterials"
+    {
+    }
+}
+

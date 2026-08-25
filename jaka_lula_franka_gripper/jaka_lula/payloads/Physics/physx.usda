@@ -1,0 +1,95 @@
+#usda 1.0
+(
+    customLayerData = {
+        string creator = "URDF USD Converter v0.1.3"
+    }
+    defaultPrim = "jaka_lula"
+    doc = """Generated from Composed Stage of root layer C:\\Users\\35235\\AppData\\Local\\Temp\\tmpzev5nx7o\\jaka_lula.usdc
+
+
+Generated from Composed Stage of root layer C:\\Users\\35235\\AppData\\Local\\Temp\\urdf_import_jaka_lula_cvu10508\\usdex_jaka_lula\\jaka_lula.usdc
+
+
+Generated from Composed Stage of root layer C:\\Users\\35235\\AppData\\Local\\Temp\\urdf_import_jaka_lula_cvu10508\\temp_jaka_lula\\jaka_lula.usd
+
+
+Generated from Composed Stage of root layer D:\\ISAAC\\jaka_minicobot\\jaka_lula_franka_gripper\\jaka_lula\\payloads\\base.usd
+"""
+    kilogramsPerUnit = 1
+    metersPerUnit = 1
+    subLayers = [
+        @./physics.usda@
+    ]
+    upAxis = "Z"
+)
+
+over "jaka_lula"
+{
+    over "Physics"
+    {
+        over "joint_1" (
+            prepend apiSchemas = ["PhysxJointAPI"]
+        )
+        {
+            float physxJoint:jointFriction = 0.02
+            float physxJoint:maxJointVelocity = 179.90875
+        }
+
+        over "joint_2" (
+            prepend apiSchemas = ["PhysxJointAPI"]
+        )
+        {
+            float physxJoint:jointFriction = 0.02
+            float physxJoint:maxJointVelocity = 179.90875
+        }
+
+        over "joint_3" (
+            prepend apiSchemas = ["PhysxJointAPI"]
+        )
+        {
+            float physxJoint:jointFriction = 0.015
+            float physxJoint:maxJointVelocity = 179.90875
+        }
+
+        over "joint_4" (
+            prepend apiSchemas = ["PhysxJointAPI"]
+        )
+        {
+            float physxJoint:jointFriction = 0.01
+            float physxJoint:maxJointVelocity = 179.90875
+        }
+
+        over "joint_5" (
+            prepend apiSchemas = ["PhysxJointAPI"]
+        )
+        {
+            float physxJoint:jointFriction = 0.01
+            float physxJoint:maxJointVelocity = 179.90875
+        }
+
+        over "joint_6" (
+            prepend apiSchemas = ["PhysxJointAPI"]
+        )
+        {
+            float physxJoint:jointFriction = 0.005
+            float physxJoint:maxJointVelocity = 179.90875
+        }
+
+        over "panda_finger_joint1" (
+            prepend apiSchemas = ["PhysxJointAPI"]
+        )
+        {
+            float physxJoint:jointFriction = 0.1
+            float physxJoint:maxJointVelocity = 11.459156
+        }
+
+        over "panda_finger_joint2" (
+            prepend apiSchemas = ["PhysxJointAPI"]
+        )
+        {
+            float physxJoint:jointFriction = 0.1
+            float physxJoint:maxJointVelocity = 11.459156
+        }
+    }
+}
+

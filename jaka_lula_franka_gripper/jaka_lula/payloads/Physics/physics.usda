@@ -1,0 +1,354 @@
+#usda 1.0
+(
+    customLayerData = {
+        string creator = "URDF USD Converter v0.1.3"
+    }
+    defaultPrim = "jaka_lula"
+    doc = """Generated from Composed Stage of root layer C:\\Users\\35235\\AppData\\Local\\Temp\\tmpzev5nx7o\\jaka_lula.usdc
+
+
+Generated from Composed Stage of root layer C:\\Users\\35235\\AppData\\Local\\Temp\\urdf_import_jaka_lula_cvu10508\\usdex_jaka_lula\\jaka_lula.usdc
+
+
+Generated from Composed Stage of root layer C:\\Users\\35235\\AppData\\Local\\Temp\\urdf_import_jaka_lula_cvu10508\\temp_jaka_lula\\jaka_lula.usd
+
+
+Generated from Composed Stage of root layer D:\\ISAAC\\jaka_minicobot\\jaka_lula_franka_gripper\\jaka_lula\\payloads\\base.usd
+"""
+    kilogramsPerUnit = 1
+    metersPerUnit = 1
+    upAxis = "Z"
+)
+
+over "jaka_lula"
+{
+    over "Geometry" (
+        prepend apiSchemas = ["PhysicsArticulationRootAPI", "NewtonArticulationRootAPI"]
+    )
+    {
+        bool newton:selfCollisionEnabled = 0
+
+        over "base_link" (
+            prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
+        )
+        {
+            point3f physics:centerOfMass = (-0.086342, -0.0000051644, -0.00087443)
+            float3 physics:diagonalInertia = (0.06074697, 0.24526402, 0.24556)
+            float physics:mass = 9.2655
+            quatf physics:principalAxes = (0.69847727, -0.6973803, -0.113645546, 0.11346767)
+
+            over "link_1" (
+                prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
+            )
+            {
+                point3f physics:centerOfMass = (-0.061659, 0.0000031055, 0.01341)
+                float3 physics:diagonalInertia = (0.0015499083, 0.0054999976, 0.0055551943)
+                float physics:mass = 1.3528
+                quatf physics:principalAxes = (0.9961122, 0.0033258852, 0.088029906, 0.00033815048)
+
+                over "link_2" (
+                    prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
+                )
+                {
+                    point3f physics:centerOfMass = (0.09108376, -0.00208452, 0.00261099)
+                    float3 physics:diagonalInertia = (0.0010981341, 0.0081998, 0.008301866)
+                    float physics:mass = 1.137
+                    quatf physics:principalAxes = (0.9808695, -0.000004436572, 0.1946667, -0.000033579123)
+
+                    over "link_3" (
+                        prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
+                    )
+                    {
+                        point3f physics:centerOfMass = (-0.000042161, -0.012483, 0.042186)
+                        float3 physics:diagonalInertia = (0.0006677061, 0.0021521722, 0.0022135216)
+                        float physics:mass = 0.81108
+                        quatf physics:principalAxes = (0.7058085, 0.04795919, 0.7041608, -0.060760193)
+
+                        over "link_4" (
+                            prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
+                        )
+                        {
+                            point3f physics:centerOfMass = (-0.0000029798, 0.034927, 0.025942)
+                            float3 physics:diagonalInertia = (0.0001904105, 0.00048581, 0.0005107495)
+                            float physics:mass = 0.30891
+                            quatf physics:principalAxes = (-0.13402118, 0.6942727, 0.6942509, -0.13431111)
+
+                            over "link_5" (
+                                prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
+                            )
+                            {
+                                point3f physics:centerOfMass = (-0.0000023325, -0.010254, 0.04455)
+                                float3 physics:diagonalInertia = (0.00051136734, 0.0016324726, 0.0016771)
+                                float physics:mass = 0.69155
+                                quatf physics:principalAxes = (0.70512253, 0.052556846, 0.7051575, -0.052847255)
+
+                                over "link_6" (
+                                    prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
+                                )
+                                {
+                                    point3f physics:centerOfMass = (0.000017982, 0.000037404, 0.018707)
+                                    float3 physics:diagonalInertia = (0.00006640171, 0.00006815388, 0.00010394041)
+                                    float physics:mass = 0.14776
+                                    quatf physics:principalAxes = (0.9997728, 0.001424371, 0.00087879767, -0.02124912)
+
+                                    over "panda_hand" (
+                                        prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
+                                    )
+                                    {
+                                        point3f physics:centerOfMass = (0, 0, 0)
+                                        float3 physics:diagonalInertia = (0.0005782786, 0.0021310295, 0.0023394448)
+                                        float physics:mass = 0.5583305
+                                        quatf physics:principalAxes = (-0.5, 0.5, 0.5, 0.5)
+
+                                        over "panda_leftfinger" (
+                                            prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
+                                        )
+                                        {
+                                            point3f physics:centerOfMass = (0, 0, 0)
+                                            float3 physics:diagonalInertia = (0.0000013347496, 0.0000039026368, 0.0000042041306)
+                                            float physics:mass = 0.014055223
+                                            quatf physics:principalAxes = (0.70710677, 0, 0.70710677, 0)
+                                        }
+
+                                        over "panda_rightfinger" (
+                                            prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
+                                        )
+                                        {
+                                            point3f physics:centerOfMass = (0, 0, 0)
+                                            float3 physics:diagonalInertia = (0.0000013347496, 0.0000039026368, 0.0000042041306)
+                                            float physics:mass = 0.014055223
+                                            quatf physics:principalAxes = (0.70710677, 0, 0.70710677, 0)
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+
+    over "Physics"
+    {
+        def PhysicsRevoluteJoint "joint_1" (
+            prepend apiSchemas = ["PhysicsDriveAPI:angular", "PhysicsJointStateAPI:angular"]
+        )
+        {
+            float drive:angular:physics:damping = 0.15
+            float drive:angular:physics:maxForce = 20
+            uniform token drive:angular:physics:type = "force"
+            uniform token physics:axis = "X"
+            custom rel physics:body0
+            prepend rel physics:body0 = </jaka_lula/Geometry/base_link>
+            custom rel physics:body1
+            prepend rel physics:body1 = </jaka_lula/Geometry/base_link/link_1>
+            point3f physics:localPos0 = (0, 0, 0.156)
+            point3f physics:localPos1 = (0, 0, 0)
+            quatf physics:localRot0 = (0.000002597353, 0.7071081, 0.0000025973434, -0.70710546)
+            quatf physics:localRot1 = (0, 0, -1, 0)
+            float physics:lowerLimit = -359.8175
+            float physics:upperLimit = 359.8175
+            custom float urdf:dynamics:damping = 0.15
+            custom float urdf:dynamics:friction = 0.02
+            custom float urdf:limit:effort = 20
+            custom float urdf:limit:velocity = 3.14
+        }
+
+        def PhysicsRevoluteJoint "joint_2" (
+            prepend apiSchemas = ["PhysicsDriveAPI:angular", "PhysicsJointStateAPI:angular"]
+        )
+        {
+            float drive:angular:physics:damping = 0.12
+            float drive:angular:physics:maxForce = 20
+            uniform token drive:angular:physics:type = "force"
+            uniform token physics:axis = "Z"
+            custom rel physics:body0
+            prepend rel physics:body0 = </jaka_lula/Geometry/base_link/link_1>
+            custom rel physics:body1
+            prepend rel physics:body1 = </jaka_lula/Geometry/base_link/link_1/link_2>
+            point3f physics:localPos0 = (-0.0001939, -0.00004769, -0.01253238)
+            point3f physics:localPos1 = (0, 0, 0)
+            quatf physics:localRot0 = (0, -1, 0, 0)
+            quatf physics:localRot1 = (0, -1, 0, 0)
+            float physics:lowerLimit = -119.97736
+            float physics:upperLimit = 119.97736
+            custom float urdf:dynamics:damping = 0.12
+            custom float urdf:dynamics:friction = 0.02
+            custom float urdf:limit:effort = 20
+            custom float urdf:limit:velocity = 3.14
+        }
+
+        def PhysicsRevoluteJoint "joint_3" (
+            prepend apiSchemas = ["PhysicsDriveAPI:angular", "PhysicsJointStateAPI:angular"]
+        )
+        {
+            float drive:angular:physics:damping = 0.1
+            float drive:angular:physics:maxForce = 15
+            uniform token drive:angular:physics:type = "force"
+            uniform token physics:axis = "Y"
+            custom rel physics:body0
+            prepend rel physics:body0 = </jaka_lula/Geometry/base_link/link_1/link_2>
+            custom rel physics:body1
+            prepend rel physics:body1 = </jaka_lula/Geometry/base_link/link_1/link_2/link_3>
+            point3f physics:localPos0 = (0.21049376, -0.00208598, 0.00703039)
+            point3f physics:localPos1 = (0, 0, 0)
+            quatf physics:localRot0 = (-0.49999815, -0.5, -0.50000185, -0.5)
+            quatf physics:localRot1 = (1, 0, 0, 0)
+            float physics:lowerLimit = -124.996475
+            float physics:upperLimit = 124.996475
+            custom float urdf:dynamics:damping = 0.1
+            custom float urdf:dynamics:friction = 0.015
+            custom float urdf:limit:effort = 15
+            custom float urdf:limit:velocity = 3.14
+        }
+
+        def PhysicsRevoluteJoint "joint_4" (
+            prepend apiSchemas = ["PhysicsDriveAPI:angular", "PhysicsJointStateAPI:angular"]
+        )
+        {
+            float drive:angular:physics:damping = 0.06
+            float drive:angular:physics:maxForce = 10
+            uniform token drive:angular:physics:type = "force"
+            uniform token physics:axis = "Y"
+            custom rel physics:body0
+            prepend rel physics:body0 = </jaka_lula/Geometry/base_link/link_1/link_2/link_3>
+            custom rel physics:body1
+            prepend rel physics:body1 = </jaka_lula/Geometry/base_link/link_1/link_2/link_3/link_4>
+            point3f physics:localPos0 = (0, 8.6736174e-19, 0.2105)
+            point3f physics:localPos1 = (0, 0, 0)
+            quatf physics:localRot0 = (-0.7071081, -0.70710546, 1.6653345e-16, 3.826175e-17)
+            quatf physics:localRot1 = (0, -1, 0, 0)
+            float physics:lowerLimit = -359.8175
+            float physics:upperLimit = 359.8175
+            custom float urdf:dynamics:damping = 0.06
+            custom float urdf:dynamics:friction = 0.01
+            custom float urdf:limit:effort = 10
+            custom float urdf:limit:velocity = 3.14
+        }
+
+        def PhysicsRevoluteJoint "joint_5" (
+            prepend apiSchemas = ["PhysicsDriveAPI:angular", "PhysicsJointStateAPI:angular"]
+        )
+        {
+            float drive:angular:physics:damping = 0.06
+            float drive:angular:physics:maxForce = 10
+            uniform token drive:angular:physics:type = "force"
+            uniform token physics:axis = "Y"
+            custom rel physics:body0
+            prepend rel physics:body0 = </jaka_lula/Geometry/base_link/link_1/link_2/link_3/link_4>
+            custom rel physics:body1
+            prepend rel physics:body1 = </jaka_lula/Geometry/base_link/link_1/link_2/link_3/link_4/link_5>
+            point3f physics:localPos0 = (4.3368087e-19, 0, 0)
+            point3f physics:localPos1 = (0, 0, 0)
+            quatf physics:localRot0 = (0.70710546, 0.7071081, 5.551115e-17, 2.7078839e-16)
+            quatf physics:localRot1 = (1, 0, 0, 0)
+            float physics:lowerLimit = -119.97736
+            float physics:upperLimit = 119.97736
+            custom float urdf:dynamics:damping = 0.06
+            custom float urdf:dynamics:friction = 0.01
+            custom float urdf:limit:effort = 10
+            custom float urdf:limit:velocity = 3.14
+        }
+
+        def PhysicsRevoluteJoint "joint_6" (
+            prepend apiSchemas = ["PhysicsDriveAPI:angular", "PhysicsJointStateAPI:angular"]
+        )
+        {
+            float drive:angular:physics:damping = 0.03
+            float drive:angular:physics:maxForce = 5
+            uniform token drive:angular:physics:type = "force"
+            uniform token physics:axis = "Z"
+            custom rel physics:body0
+            prepend rel physics:body0 = </jaka_lula/Geometry/base_link/link_1/link_2/link_3/link_4/link_5>
+            custom rel physics:body1
+            prepend rel physics:body1 = </jaka_lula/Geometry/base_link/link_1/link_2/link_3/link_4/link_5/link_6>
+            point3f physics:localPos0 = (-4.3368087e-19, -8.6736174e-19, 0.1203)
+            point3f physics:localPos1 = (0, 0, 0)
+            quatf physics:localRot0 = (1, 0, 0, 0)
+            quatf physics:localRot1 = (1, 0, 0, 0)
+            float physics:lowerLimit = -359.8175
+            float physics:upperLimit = 359.8175
+            custom float urdf:dynamics:damping = 0.03
+            custom float urdf:dynamics:friction = 0.005
+            custom float urdf:limit:effort = 5
+            custom float urdf:limit:velocity = 3.14
+        }
+
+        def PhysicsPrismaticJoint "panda_finger_joint1" (
+            prepend apiSchemas = ["PhysicsDriveAPI:linear", "PhysicsJointStateAPI:linear"]
+        )
+        {
+            float drive:linear:physics:damping = 10
+            float drive:linear:physics:maxForce = 20
+            float drive:linear:physics:stiffness = 1000
+            uniform token drive:linear:physics:type = "force"
+            uniform token physics:axis = "Y"
+            custom rel physics:body0
+            prepend rel physics:body0 = </jaka_lula/Geometry/base_link/link_1/link_2/link_3/link_4/link_5/link_6/panda_hand>
+            custom rel physics:body1
+            prepend rel physics:body1 = </jaka_lula/Geometry/base_link/link_1/link_2/link_3/link_4/link_5/link_6/panda_hand/panda_leftfinger>
+            point3f physics:localPos0 = (-4.3368087e-19, -8.6736174e-19, 0.0584)
+            point3f physics:localPos1 = (0, 0, 0)
+            quatf physics:localRot0 = (1, 0, 0, 0)
+            quatf physics:localRot1 = (1, 0, 0, 0)
+            float physics:lowerLimit = 0
+            float physics:upperLimit = 0.04
+            custom float urdf:dynamics:damping = 10
+            custom float urdf:dynamics:friction = 0.1
+            custom float urdf:limit:effort = 20
+            custom float urdf:limit:velocity = 0.2
+        }
+
+        def PhysicsPrismaticJoint "panda_finger_joint2" (
+            prepend apiSchemas = ["NewtonMimicAPI", "PhysicsDriveAPI:linear", "PhysicsJointStateAPI:linear"]
+        )
+        {
+            float drive:linear:physics:damping = 10
+            float drive:linear:physics:maxForce = 20
+            float drive:linear:physics:stiffness = 1000
+            uniform token drive:linear:physics:type = "force"
+            rel newton:mimicJoint = </jaka_lula/Physics/panda_finger_joint1>
+            uniform token physics:axis = "Y"
+            custom rel physics:body0
+            prepend rel physics:body0 = </jaka_lula/Geometry/base_link/link_1/link_2/link_3/link_4/link_5/link_6/panda_hand>
+            custom rel physics:body1
+            prepend rel physics:body1 = </jaka_lula/Geometry/base_link/link_1/link_2/link_3/link_4/link_5/link_6/panda_hand/panda_rightfinger>
+            point3f physics:localPos0 = (-4.3368087e-19, -8.6736174e-19, 0.0584)
+            point3f physics:localPos1 = (0, 0, 0)
+            quatf physics:localRot0 = (0, -1, 0, 0)
+            quatf physics:localRot1 = (0, -1, 0, 0)
+            float physics:lowerLimit = 0
+            float physics:upperLimit = 0.04
+            custom float urdf:dynamics:damping = 10
+            custom float urdf:dynamics:friction = 0.1
+            custom float urdf:limit:effort = 20
+            custom float urdf:limit:velocity = 0.2
+        }
+
+        def PhysicsFixedJoint "root_joint"
+        {
+            custom rel physics:body0
+            prepend rel physics:body0 = </jaka_lula>
+            custom rel physics:body1
+            prepend rel physics:body1 = </jaka_lula/Geometry/base_link>
+            point3f physics:localPos0 = (0, 0, 0)
+            point3f physics:localPos1 = (0, 0, 0)
+            quatf physics:localRot0 = (1, 0, 0, 0)
+            quatf physics:localRot1 = (1, 0, 0, 0)
+        }
+
+        def PhysicsFixedJoint "jaka_to_panda_hand"
+        {
+            custom rel physics:body0
+            prepend rel physics:body0 = </jaka_lula/Geometry/base_link/link_1/link_2/link_3/link_4/link_5/link_6>
+            custom rel physics:body1
+            prepend rel physics:body1 = </jaka_lula/Geometry/base_link/link_1/link_2/link_3/link_4/link_5/link_6/panda_hand>
+            point3f physics:localPos0 = (4.3368087e-19, -8.6736174e-19, 0.039)
+            point3f physics:localPos1 = (0, 0, 0)
+            quatf physics:localRot0 = (1, 0, 0, 0)
+            quatf physics:localRot1 = (1, 0, 0, 0)
+        }
+    }
+}
+

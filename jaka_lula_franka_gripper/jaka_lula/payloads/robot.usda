@@ -1,0 +1,174 @@
+#usda 1.0
+(
+    customLayerData = {
+        string creator = "URDF USD Converter v0.1.3"
+    }
+    defaultPrim = "jaka_lula"
+    doc = """Generated from Composed Stage of root layer C:\\Users\\35235\\AppData\\Local\\Temp\\tmpzev5nx7o\\jaka_lula.usdc
+
+
+Generated from Composed Stage of root layer C:\\Users\\35235\\AppData\\Local\\Temp\\urdf_import_jaka_lula_cvu10508\\usdex_jaka_lula\\jaka_lula.usdc
+
+
+Generated from Composed Stage of root layer C:\\Users\\35235\\AppData\\Local\\Temp\\urdf_import_jaka_lula_cvu10508\\temp_jaka_lula\\jaka_lula.usd
+"""
+    kilogramsPerUnit = 1
+    metersPerUnit = 1
+    upAxis = "Z"
+)
+
+over "jaka_lula" (
+    prepend apiSchemas = ["IsaacRobotAPI"]
+)
+{
+    prepend rel isaac:physics:robotJoints = [
+        </jaka_lula/Physics/jaka_to_panda_hand>,
+        </jaka_lula/Physics/panda_finger_joint1>,
+        </jaka_lula/Physics/panda_finger_joint2>,
+        </jaka_lula/Physics/joint_6>,
+        </jaka_lula/Physics/joint_5>,
+        </jaka_lula/Physics/joint_4>,
+        </jaka_lula/Physics/joint_3>,
+        </jaka_lula/Physics/joint_2>,
+        </jaka_lula/Physics/joint_1>,
+        </jaka_lula/Physics/root_joint>,
+    ]
+    prepend rel isaac:physics:robotLinks = [
+        </jaka_lula/Geometry/base_link/link_1/link_2/link_3/link_4/link_5/link_6/panda_hand>,
+        </jaka_lula/Geometry/base_link/link_1/link_2/link_3/link_4/link_5/link_6>,
+        </jaka_lula/Geometry/base_link/link_1/link_2/link_3/link_4/link_5>,
+        </jaka_lula/Geometry/base_link/link_1/link_2/link_3/link_4>,
+        </jaka_lula/Geometry/base_link/link_1/link_2/link_3>,
+        </jaka_lula/Geometry/base_link/link_1/link_2>,
+        </jaka_lula/Geometry/base_link/link_1>,
+        </jaka_lula/Geometry/base_link>,
+        </jaka_lula/Geometry/base_link/link_1/link_2/link_3/link_4/link_5/link_6/panda_hand/panda_leftfinger>,
+        </jaka_lula/Geometry/base_link/link_1/link_2/link_3/link_4/link_5/link_6/panda_hand/panda_rightfinger>,
+    ]
+    token isaac:robotType = "Default"
+
+    over "Geometry"
+    {
+        over "base_link" (
+            prepend apiSchemas = ["IsaacLinkAPI"]
+        )
+        {
+            over "link_1" (
+                prepend apiSchemas = ["IsaacLinkAPI"]
+            )
+            {
+                over "link_2" (
+                    prepend apiSchemas = ["IsaacLinkAPI"]
+                )
+                {
+                    over "link_3" (
+                        prepend apiSchemas = ["IsaacLinkAPI"]
+                    )
+                    {
+                        over "link_4" (
+                            prepend apiSchemas = ["IsaacLinkAPI"]
+                        )
+                        {
+                            over "link_5" (
+                                prepend apiSchemas = ["IsaacLinkAPI"]
+                            )
+                            {
+                                over "link_6" (
+                                    prepend apiSchemas = ["IsaacLinkAPI"]
+                                )
+                                {
+                                    over "panda_hand" (
+                                        prepend apiSchemas = ["IsaacLinkAPI"]
+                                    )
+                                    {
+                                        over "panda_leftfinger" (
+                                            prepend apiSchemas = ["IsaacLinkAPI"]
+                                        )
+                                        {
+                                        }
+
+                                        over "panda_rightfinger" (
+                                            prepend apiSchemas = ["IsaacLinkAPI"]
+                                        )
+                                        {
+                                        }
+
+                                        over "jaka_gripper_center" (
+                                            prepend apiSchemas = ["IsaacSiteAPI"]
+                                        )
+                                        {
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+
+    over "Physics"
+    {
+        over "root_joint" (
+            prepend apiSchemas = ["IsaacJointAPI"]
+        )
+        {
+        }
+
+        over "joint_1" (
+            prepend apiSchemas = ["IsaacJointAPI"]
+        )
+        {
+        }
+
+        over "joint_2" (
+            prepend apiSchemas = ["IsaacJointAPI"]
+        )
+        {
+        }
+
+        over "joint_3" (
+            prepend apiSchemas = ["IsaacJointAPI"]
+        )
+        {
+        }
+
+        over "joint_4" (
+            prepend apiSchemas = ["IsaacJointAPI"]
+        )
+        {
+        }
+
+        over "joint_5" (
+            prepend apiSchemas = ["IsaacJointAPI"]
+        )
+        {
+        }
+
+        over "joint_6" (
+            prepend apiSchemas = ["IsaacJointAPI"]
+        )
+        {
+        }
+
+        over "jaka_to_panda_hand" (
+            prepend apiSchemas = ["IsaacJointAPI"]
+        )
+        {
+        }
+
+        over "panda_finger_joint1" (
+            prepend apiSchemas = ["IsaacJointAPI"]
+        )
+        {
+        }
+
+        over "panda_finger_joint2" (
+            prepend apiSchemas = ["IsaacJointAPI"]
+        )
+        {
+        }
+    }
+}
+
